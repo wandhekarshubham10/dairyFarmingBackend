@@ -1,0 +1,14 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.32,<1
+pymongo>=4.10,<5
+argon2-cffi>=23.1,<25
+PyJWT>=2.10,<3
+python-multipart>=0.0.20,<1
+email-validator>=2.2,<3
+pydantic-settings>=2.7,<3
+pytest>=8.3,<9
+pytest-anyio>=0.0.0
+httpx>=0.28,<1
+openpyxl>=3.1,<4
+reportlab>=4.2,<5
+tzdata>=2025.1
